@@ -1,0 +1,14 @@
+D:\C#\Developer_priloj\Serializatiya\Serializatiya_Practik\Serializatiya_Practik\bin\Debug\net8.0\Serializatiya_Practik.exe
+D:\C#\Developer_priloj\Serializatiya\Serializatiya_Practik\Serializatiya_Practik\bin\Debug\net8.0\Serializatiya_Practik.deps.json
+D:\C#\Developer_priloj\Serializatiya\Serializatiya_Practik\Serializatiya_Practik\bin\Debug\net8.0\Serializatiya_Practik.runtimeconfig.json
+D:\C#\Developer_priloj\Serializatiya\Serializatiya_Practik\Serializatiya_Practik\bin\Debug\net8.0\Serializatiya_Practik.dll
+D:\C#\Developer_priloj\Serializatiya\Serializatiya_Practik\Serializatiya_Practik\bin\Debug\net8.0\Serializatiya_Practik.pdb
+D:\C#\Developer_priloj\Serializatiya\Serializatiya_Practik\Serializatiya_Practik\obj\Debug\net8.0\Serializatiya_Practik.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#\Developer_priloj\Serializatiya\Serializatiya_Practik\Serializatiya_Practik\obj\Debug\net8.0\Serializatiya_Practik.AssemblyInfoInputs.cache
+D:\C#\Developer_priloj\Serializatiya\Serializatiya_Practik\Serializatiya_Practik\obj\Debug\net8.0\Serializatiya_Practik.AssemblyInfo.cs
+D:\C#\Developer_priloj\Serializatiya\Serializatiya_Practik\Serializatiya_Practik\obj\Debug\net8.0\Serializatiya_Practik.csproj.CoreCompileInputs.cache
+D:\C#\Developer_priloj\Serializatiya\Serializatiya_Practik\Serializatiya_Practik\obj\Debug\net8.0\Serializatiya_Practik.dll
+D:\C#\Developer_priloj\Serializatiya\Serializatiya_Practik\Serializatiya_Practik\obj\Debug\net8.0\refint\Serializatiya_Practik.dll
+D:\C#\Developer_priloj\Serializatiya\Serializatiya_Practik\Serializatiya_Practik\obj\Debug\net8.0\Serializatiya_Practik.pdb
+D:\C#\Developer_priloj\Serializatiya\Serializatiya_Practik\Serializatiya_Practik\obj\Debug\net8.0\Serializatiya_Practik.genruntimeconfig.cache
+D:\C#\Developer_priloj\Serializatiya\Serializatiya_Practik\Serializatiya_Practik\obj\Debug\net8.0\ref\Serializatiya_Practik.dll

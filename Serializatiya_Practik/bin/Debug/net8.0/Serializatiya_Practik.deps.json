@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Serializatiya_Practik/1.0.0": {
+        "runtime": {
+          "Serializatiya_Practik.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Serializatiya_Practik/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
