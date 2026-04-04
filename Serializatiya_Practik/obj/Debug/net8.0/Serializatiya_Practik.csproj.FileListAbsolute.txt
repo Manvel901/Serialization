@@ -12,3 +12,4 @@ D:\C#\Developer_priloj\Serializatiya\Serializatiya_Practik\Serializatiya_Practik
 D:\C#\Developer_priloj\Serializatiya\Serializatiya_Practik\Serializatiya_Practik\obj\Debug\net8.0\Serializatiya_Practik.pdb
 D:\C#\Developer_priloj\Serializatiya\Serializatiya_Practik\Serializatiya_Practik\obj\Debug\net8.0\Serializatiya_Practik.genruntimeconfig.cache
 D:\C#\Developer_priloj\Serializatiya\Serializatiya_Practik\Serializatiya_Practik\obj\Debug\net8.0\ref\Serializatiya_Practik.dll
+D:\C#\Developer_priloj\Serializatiya\Serializatiya_Practik\Serializatiya_Practik\obj\Debug\net8.0\Serializatiya_Practik.sourcelink.json

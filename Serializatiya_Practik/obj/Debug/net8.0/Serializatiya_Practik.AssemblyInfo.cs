@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Serializatiya_Practik")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d9a3746a88c44adfd4079ab988ce126636423b92")]
 [assembly: System.Reflection.AssemblyProductAttribute("Serializatiya_Practik")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Serializatiya_Practik")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

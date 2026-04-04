@@ -5,6 +5,10 @@
     {
       "AbsoluteMoniker": "D:0:0:{012FAA74-7372-458D-ACB0-C4117C5F54D7}|Serializatiya_Practik\\Serializatiya_Practik.csproj|d:\\c#\\developer_priloj\\serializatiya\\serializatiya_practik\\serializatiya_practik\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{012FAA74-7372-458D-ACB0-C4117C5F54D7}|Serializatiya_Practik\\Serializatiya_Practik.csproj|solutionrelative:serializatiya_practik\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{012FAA74-7372-458D-ACB0-C4117C5F54D7}|Serializatiya_Practik\\Serializatiya_Practik.csproj|d:\\c#\\developer_priloj\\serializatiya\\serializatiya_practik\\serializatiya_practik\\weather.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{012FAA74-7372-458D-ACB0-C4117C5F54D7}|Serializatiya_Practik\\Serializatiya_Practik.csproj|solutionrelative:serializatiya_practik\\weather.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,7 +18,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Bookmark",
@@ -38,13 +42,26 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Weather.cs",
+              "DocumentMoniker": "D:\\C#\\Developer_priloj\\Serializatiya\\Serializatiya_Practik\\Serializatiya_Practik\\Weather.cs",
+              "RelativeDocumentMoniker": "Serializatiya_Practik\\Weather.cs",
+              "ToolTip": "D:\\C#\\Developer_priloj\\Serializatiya\\Serializatiya_Practik\\Serializatiya_Practik\\Weather.cs",
+              "RelativeToolTip": "Serializatiya_Practik\\Weather.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-04T20:13:32.532Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
               "DocumentMoniker": "D:\\C#\\Developer_priloj\\Serializatiya\\Serializatiya_Practik\\Serializatiya_Practik\\Program.cs",
               "RelativeDocumentMoniker": "Serializatiya_Practik\\Program.cs",
               "ToolTip": "D:\\C#\\Developer_priloj\\Serializatiya\\Serializatiya_Practik\\Serializatiya_Practik\\Program.cs",
               "RelativeToolTip": "Serializatiya_Practik\\Program.cs",
-              "ViewState": "AgIAABUAAAAAAAAAAAAYwA8AAAAlAAAAAAAAAA==",
+              "ViewState": "AgIAADcAAAAAAAAAAAAkwFYAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-04-03T18:10:56.681Z",
               "EditorCaption": ""
